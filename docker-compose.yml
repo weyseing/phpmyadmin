@@ -1,0 +1,14 @@
+services:
+  phpmyadmin:
+    build: .
+    container_name: phpmyadmin
+    environment:
+      UPLOAD_LIMIT: 300M
+    ports:
+      - "8080:80"
+    networks:
+      - global-net
+
+networks:
+  global-net:
+    external: true
