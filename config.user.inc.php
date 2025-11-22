@@ -16,7 +16,7 @@ $cfg['Servers'][$i]['port'] = '3306';
 $cfg['Servers'][$i]['auth_type'] = 'cookie';
 
 /* general settings */
-$cfg['MaxRows'] = 5000;
+$cfg['MaxRows'] = 50;
 $cfg['UploadDir'] = '';
 $cfg['SaveDir'] = '';
 $cfg['PmaAbsoluteUri'] = '';
